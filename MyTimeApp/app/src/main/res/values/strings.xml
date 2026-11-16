@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Smart Pomodoro</string>
+    <string name="title_app">Smart Pomodoro Focus Timer</string>
+
+    <!-- Status strings -->
+    <string name="status_ready">Ready to Focus</string>
+    <string name="status_focusing">Focusing...</string>
+    <string name="status_stopped">Timer Stopped</string>
+
+    <!-- Timer section -->
+    <string name="default_timer">25:00</string>
+    <string name="finish_timer">00:00</string>
+    <string name="remaining_time_label">Remaining Time</string>
+
+    <!-- Buttons -->
+    <string name="btn_start_focus">Start Focus</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_back_to_home">Back to Home</string>
+
+    <!-- Finish Activity -->
+    <string name="finish_title">Focus Session Complete!</string>
+    <string name="finish_desc">Great job staying focused!</string>
+
+    <!-- Receiver & Notification Messages -->
+    <string name="toast_screen_on_focus">保持專注！還有 %1$d 分鐘</string>
+    <string name="boot_notification_title">智慧番茄鐘提醒</string>
+    <string name="boot_notification_message">裝置已重新啟動，記得開始今日學習課程！</string>
+    <string name="timer_finished_notification_title">專注時間結束！</string>
+    <string name="timer_finished_notification_message">恭喜完成專注，點擊查看結果。</string>
+    <string name="audio_plugged">已插入耳機，恢復專注音效</string>
+    <string name="audio_unplugged">已拔除耳機，暫停專注音效</string>
+</resources>

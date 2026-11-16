@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Tomato body -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M12,5C7.03,5 3,9.03 3,14C3,18.97 7.03,22 12,22C16.97,22 21,18.97 21,14C21,9.03 16.97,5 12,5Z" />
+    <!-- Tomato stem / leaves -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M12,2C11.45,2 11,2.45 11,3C11,3.8 10.5,4.5 9.7,4.8C9.2,5 8.6,4.9 8.2,4.5C7.8,4.1 7.2,4.1 6.8,4.5C6.4,4.9 6.4,5.5 6.8,5.9C7.8,6.9 9.3,7.2 10.6,6.7C11,6.5 11.5,6.5 11.9,6.7C13.2,7.2 14.7,6.9 15.7,5.9C16.1,5.5 16.1,4.9 15.7,4.5C15.3,4.1 14.7,4.1 14.3,4.5C13.9,4.9 13.3,5 12.8,4.8C12,4.5 11.5,3.8 11.5,3C11.5,2.45 11.1,2 10.55,2L12,2Z" />
+</vector>
