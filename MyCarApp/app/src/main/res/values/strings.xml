@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MyCarApp</string>
+    <string name="title">二手車資料庫管理系統</string>
+    <string name="label_brand">車廠品牌</string>
+    <string name="hint_brand">請輸入車廠品牌</string>
+    <string name="label_model">車款</string>
+    <string name="hint_model">請輸入車款</string>
+    <string name="label_year">出廠年份</string>
+    <string name="hint_year">例如：2022</string>
+    <string name="label_price">價格</string>
+    <string name="hint_price">請輸入價格</string>
+    <string name="btn_insert">新增</string>
+    <string name="btn_update">修改</string>
+    <string name="btn_delete">刪除</string>
+    <string name="btn_query">查詢</string>
+</resources>
