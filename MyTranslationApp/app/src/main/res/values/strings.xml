@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AI 智慧翻譯機</string>
+    <string name="app_subtitle">Translate Your Words</string>
+    <string name="source_language_label">來源語言</string>
+    <string name="target_language_label">目標語言</string>
+    <string name="input_section_title">輸入原文</string>
+    <string name="input_hint">請輸入想要翻譯的文字…</string>
+    <string name="btn_clear">清除</string>
+    <string name="btn_translate">開始翻譯</string>
+    <string name="result_section_title">翻譯結果</string>
+    <string name="result_default">翻譯結果將顯示於此</string>
+    <string name="btn_copy">複製結果</string>
+</resources>
